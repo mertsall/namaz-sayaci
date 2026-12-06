@@ -6,7 +6,7 @@ android {
         applicationId "tr.namazsayaci.tv"
         minSdk 26
         targetSdk 34
-        versionCode 2
-        versionName "1.1-tv"
+        versionCode 3
+        versionName "1.2-tv"
     }
 }
